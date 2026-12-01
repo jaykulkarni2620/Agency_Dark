@@ -8,7 +8,7 @@ import feaIcon04 from "../../images/icon/fea-small-icon04.svg";
 import feaIcon05 from "../../images/icon/fea-small-icon05.svg";
 import feaIcon06 from "../../images/icon/fea-small-icon06.svg";
 import featureImg01 from "../../images/feature/feature-img01.png";
-import ceo from "../../images/icon/ceo_1.png"
+// import ceo from "../../images/icon/ceo_1.png"
 import BrandSection from "./BrandSection";
 
 
