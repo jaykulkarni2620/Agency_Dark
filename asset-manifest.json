@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.70671193.css",
-    "main.js": "/static/js/main.e0d1ffbc.js",
+    "main.css": "/static/css/main.9a7420b4.css",
+    "main.js": "/static/js/main.c16d061f.js",
     "static/js/488.a8472364.chunk.js": "/static/js/488.a8472364.chunk.js",
     "static/media/artificial-intelligence-11761.gif": "/static/media/artificial-intelligence-11761.e2cf0a14ea4a90e85741.gif",
     "static/media/download.mp4": "/static/media/download.c035ee3809c62bc7030a.mp4",
@@ -59,7 +59,6 @@
     "static/media/testimonial-bg.png": "/static/media/testimonial-bg.89706b3f0fc58b127408.png",
     "static/media/features-gradient-bg.png": "/static/media/features-gradient-bg.fe7913709e637dea33f1.png",
     "static/media/footer-bg02.png": "/static/media/footer-bg02.122949ba85ae8bb3356f.png",
-    "static/media/ceo_1.png": "/static/media/ceo_1.7352d4a5ed986cc339f8.png",
     "static/media/img03.jpg": "/static/media/img03.59a6c642fc9f8d44fc5a.jpg",
     "static/media/fa-brands-400.ttf": "/static/media/fa-brands-400.176a65f44a88183cf1dc.ttf",
     "static/media/bootcamp-bg.png": "/static/media/bootcamp-bg.9e721701f39012ef4118.png",
@@ -188,12 +187,12 @@
     "static/media/location-icon.svg": "/static/media/location-icon.30c7fb2f1a1d3978727e18a8ca5770c1.svg",
     "static/media/user-balck-icon.svg": "/static/media/user-balck-icon.502f7a9f42531f390f25cec82665f705.svg",
     "static/media/down-white-icon.svg": "/static/media/down-white-icon.39641759fc268ff2b9910442521d1f15.svg",
-    "main.70671193.css.map": "/static/css/main.70671193.css.map",
-    "main.e0d1ffbc.js.map": "/static/js/main.e0d1ffbc.js.map",
+    "main.9a7420b4.css.map": "/static/css/main.9a7420b4.css.map",
+    "main.c16d061f.js.map": "/static/js/main.c16d061f.js.map",
     "488.a8472364.chunk.js.map": "/static/js/488.a8472364.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.70671193.css",
-    "static/js/main.e0d1ffbc.js"
+    "static/css/main.9a7420b4.css",
+    "static/js/main.c16d061f.js"
   ]
 }
