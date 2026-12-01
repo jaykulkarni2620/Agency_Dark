@@ -29,8 +29,8 @@ const DEFAULT_IMAGES = [
   projectImg12,
 ];
 
-const CARD_WIDTH = 260;
-const GAP = 20;
+const CARD_WIDTH = 340;
+const GAP = 40;
 const COUNT = 20;
 const CYLINDER_RADIUS = ((CARD_WIDTH + GAP) * COUNT) / (2 * Math.PI);
 const DRAG_FACTOR = 0.2;

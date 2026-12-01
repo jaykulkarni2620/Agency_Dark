@@ -46,7 +46,7 @@ const FeaturesAndBrands: React.FC = () => {
                 >
                   <div className="xb-item--inner justify-content-end xb-border">
                     <h2 className="xb-item--title text-end">
-                     Experience Since <br /> 2024
+                      Experience Since <br /> 2024
                     </h2>
                     <span className="xb-item--icon">
                       <img src={feaIcon01} alt="icon" />
@@ -61,7 +61,7 @@ const FeaturesAndBrands: React.FC = () => {
                 >
                   <div className="xb-item--inner justify-content-end xb-border">
                     <h2 className="xb-item--title text-end">
-                    In-House Dream <br /> Team
+                      In-House Dream <br /> Team
                     </h2>
                     <span className="xb-item--icon">
                       <img src={feaIcon02} alt="icon" />
@@ -76,7 +76,7 @@ const FeaturesAndBrands: React.FC = () => {
                 >
                   <div className="xb-item--inner justify-content-end xb-border">
                     <h2 className="xb-item--title text-end">
-                    Customer-Centric<br />
+                      Customer-Centric<br />
                     </h2>
                     <span className="xb-item--icon">
                       <img src={feaIcon03} alt="icon" />
@@ -99,7 +99,7 @@ const FeaturesAndBrands: React.FC = () => {
                       <img src={feaIcon04} alt="icon" />
                     </span>
                     <h2 className="xb-item--title">
-                    Transparent <br /> Pricing
+                      Transparent <br /> Pricing
                     </h2>
                   </div>
                 </div>
@@ -129,7 +129,7 @@ const FeaturesAndBrands: React.FC = () => {
                       <img src={feaIcon06} alt="icon" />
                     </span>
                     <h2 className="xb-item--title">
-                    Timely Delivery <br /> 
+                      Timely Delivery <br />
                     </h2>
                   </div>
                 </div>
@@ -177,14 +177,14 @@ const FeaturesAndBrands: React.FC = () => {
                     <img src={featureImg01} alt="simage" />
                   </span>
                 </ul> */}
-                <img src={ceo} alt="icon" />
+                {/* <img src={ceo} alt="icon" /> */}
 
               </div>
             </div>
           </div>
         </div>
       </section>
-      <BrandSection/>
+      <BrandSection />
     </div>
   );
 };
